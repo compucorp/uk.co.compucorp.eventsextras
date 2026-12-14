@@ -13,11 +13,11 @@
       <directory>./tests/phpunit</directory>
     </testsuite>
   </testsuites>
-  <filter>
-    <whitelist>
+  <coverage>
+    <include>
       <directory suffix=".php">./</directory>
-    </whitelist>
-  </filter>
+    </include>
+  </coverage>
   <listeners>
     <listener class="Civi\Test\CiviTestListener">
       <arguments/>
