@@ -19,7 +19,7 @@ class CRM_EventsExtras_Hook_BuildForm_EventRegistrationTest extends BaseHeadless
    */
   private $eventRegistrationForm;
 
-  public function setUp() {
+  public function setUp(): void {
     $event = EventFabricator::fabricate();
 
     $formController = new CRM_Core_Controller();
