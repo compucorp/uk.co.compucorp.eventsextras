@@ -20,6 +20,7 @@ abstract class CRM_EventsExtras_Hook_BuildForm_BaseEvent {
    */
   protected $eventTabAndClassMap = [
     SettingsManager::EVENT_INFO => 'crm-event-manage-eventinfo',
+    SettingsManager::EVENT_LOCATION => 'crm-event-manage-location',
     SettingsManager::EVENT_FEE => 'crm-event-manage-fee',
     SettingsManager::EVENT_REGISTRATION => 'crm-event-manage-registration',
   ];

@@ -10,6 +10,7 @@ class CRM_EventsExtras_SettingsManager {
    */
   const EVENT_TAB = 'event_tab';
   const EVENT_INFO = 'event_info';
+  const EVENT_LOCATION = 'event_location';
   const EVENT_FEE = 'event_fee';
   const EVENT_REGISTRATION = 'event_online_registration';
 
